@@ -1,0 +1,1 @@
+Menga oyin kerak sumbwaysurfers ni yangilangan versiyasini yasaş kerak unda odamlari ozgaradi umuman koidalari osa osa boladi lekn imkoniyat kopayadi çana kop bolsi sart ful pul ham ful keyin esa kiyim sotibolip kiyintris ham qosis kerak
